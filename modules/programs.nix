@@ -15,7 +15,7 @@
 
   # ─── programs ───
   programs.fish.enable    = true;
-  programs.firefox.enable = true;
+  # programs.firefox.enable = true;
   programs.direnv.enable  = true;
   programs.nix-ld.enable  = true;
 
