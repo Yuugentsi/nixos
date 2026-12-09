@@ -17,6 +17,7 @@ in
 
     # apps
     kitty
+    brave-origin
     mpv
 
     # hyprland
