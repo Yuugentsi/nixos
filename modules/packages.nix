@@ -17,7 +17,7 @@ in
 
     # apps
     kitty
-    rofi
+    mpv
 
     # hyprland
     hypridle
@@ -26,36 +26,37 @@ in
     hyprsunset
 
     # desktop
+    rofi
+    udiskie
     adw-gtk3
     kdePackages.qtdeclarative
     kdePackages.qtimageformats
-    udiskie
 
     # cli
-    aria2
-    brightnessctl
-    cliphist
-    deno
-    fd
+    git
+    yt-dlp
     ffmpeg
-    ffmpegthumbnailer
-    fzf
+    aria2
     gallery-dl
-    imagemagick
-    jq
-    nix-output-monitor
+    wl-clipboard
+    wl-clip-persist
+    cliphist
     playerctl
-    psmisc
+    brightnessctl
+    imagemagick
+
+    # misc
+    fzf
+    fd
+    gh
+    jq
+    deno
+    ffmpegthumbnailer
+    nix-output-monitor
     ripgrep
+    psmisc
     socat
     unzip
-    wf-recorder
-    wl-clip-persist
-    wl-clipboard
-    yt-dlp
     zip
-    gh
-    git
-    mpv
   ];
 }
